@@ -1,0 +1,6 @@
+codice=12
+nome=3.0
+file=Vento-e-Brace-3.0.apk
+peso=17920756
+sha256=750ca12febc6291c790fb8c6e136afe0dd4789473944ac5cfb040a0f5434d620
+note=Tre nuovi lottatori, tre arene, super filmate e voci
