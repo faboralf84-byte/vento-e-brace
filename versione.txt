@@ -1,6 +1,6 @@
-codice=12
-nome=3.0
-file=Vento-e-Brace-3.0.apk
-peso=17920756
-sha256=750ca12febc6291c790fb8c6e136afe0dd4789473944ac5cfb040a0f5434d620
-note=Tre nuovi lottatori, tre arene, super filmate e voci
+codice=13
+nome=3.1
+file=Vento-e-Brace-3.1.apk
+peso=26145524
+sha256=9208acea22d53cf7f7cde177c093a0ac028d9334cd4aee5a04cb07b0aa4c571b
+note=Zenit, Nerio, Vesper e Urmak rifatti da capo
