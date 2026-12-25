@@ -1,6 +1,6 @@
-codice=13
-nome=3.1
-file=Vento-e-Brace-3.1.apk
-peso=26145524
-sha256=9208acea22d53cf7f7cde177c093a0ac028d9334cd4aee5a04cb07b0aa4c571b
-note=Zenit, Nerio, Vesper e Urmak rifatti da capo
+codice=14
+nome=3.2
+file=Vento-e-Brace-3.2.apk
+peso=26149620
+sha256=5a896ba1ea7f419cd3bc92bb64430ed9ead2e376069a18169ce37884f1c7b3af
+note=Modalità cinema: via la HUD, due bande nere
