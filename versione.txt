@@ -1,6 +1,6 @@
-codice=15
-nome=3.3
-file=Vento-e-Brace-3.3.apk
-peso=26149620
-sha256=85fcf973975ed6318e582a3d5ba8007842ba93707827c8a54e809d9039351795
-note=La sfera di Electro si riflette su pavimenti e metalli
+codice=16
+nome=3.4
+file=Vento-e-Brace-3.4.apk
+peso=26166004
+sha256=40d6e96f25cb7ccac3037c4cee481d76888fc963c0556da33a9a66b1a3b8786c
+note=Partita in due con Wi-Fi o hotspot
