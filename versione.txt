@@ -1,6 +1,6 @@
-codice=16
-nome=3.4
-file=Vento-e-Brace-3.4.apk
+codice=17
+nome=3.5
+file=Vento-e-Brace-3.5.apk
 peso=26166004
-sha256=40d6e96f25cb7ccac3037c4cee481d76888fc963c0556da33a9a66b1a3b8786c
-note=Partita in due con Wi-Fi o hotspot
+sha256=53bb7ad4d65a4f0780df93df12a9001e307850c26eea5d9c38fc489f59f91ce6
+note=Lottatori più resistenti
