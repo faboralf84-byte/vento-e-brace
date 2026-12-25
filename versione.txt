@@ -1,6 +1,6 @@
-codice=14
-nome=3.2
-file=Vento-e-Brace-3.2.apk
+codice=15
+nome=3.3
+file=Vento-e-Brace-3.3.apk
 peso=26149620
-sha256=5a896ba1ea7f419cd3bc92bb64430ed9ead2e376069a18169ce37884f1c7b3af
-note=Modalità cinema: via la HUD, due bande nere
+sha256=85fcf973975ed6318e582a3d5ba8007842ba93707827c8a54e809d9039351795
+note=La sfera di Electro si riflette su pavimenti e metalli
