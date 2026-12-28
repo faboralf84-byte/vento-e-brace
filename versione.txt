@@ -1,6 +1,6 @@
-codice=17
-nome=3.5
-file=Vento-e-Brace-3.5.apk
-peso=26166004
-sha256=53bb7ad4d65a4f0780df93df12a9001e307850c26eea5d9c38fc489f59f91ce6
-note=Lottatori più resistenti
+codice=18
+nome=3.6
+file=Vento-e-Brace-3.6.apk
+peso=26243828
+sha256=d23e159da21bf96f59f3234bddc53b1696ec3355b5fce6c34224a59ab1c52dc1
+note=Fight!, K.O. e passaggio tra i round
