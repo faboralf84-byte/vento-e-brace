@@ -1,6 +1,6 @@
-codice=18
-nome=3.6
-file=Vento-e-Brace-3.6.apk
-peso=26243828
-sha256=d23e159da21bf96f59f3234bddc53b1696ec3355b5fce6c34224a59ab1c52dc1
-note=Fight!, K.O. e passaggio tra i round
+codice=19
+nome=3.7
+file=Vento-e-Brace-3.7.apk
+peso=36545268
+sha256=ca45296980967c23dcfccfba9b0803a1582d2882bdb489d190c28110b21c12e9
+note=Nuovi Bao, Electro e Gola dei colossi, generazione di fotogrammi
