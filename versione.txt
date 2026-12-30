@@ -1,6 +1,6 @@
-codice=21
-nome=3.9
-file=Vento-e-Brace-3.9.apk
-peso=46957300
-sha256=55b9837ec8b27dc822e7c40a6de4f6bc945ef28e01bda14e4f77eca69273a630
-note=Voci vere per tutti e sette i lottatori e un brano da battaglia diverso per ogni arena
+codice=22
+nome=4.0
+file=Vento-e-Brace-4.0.apk
+peso=57774836
+sha256=335afc069182ced2e5c2bbc2f8bd3191b5c5f1bd7bcffbb7ec368dc63a1d436f
+note=Filmato d'apertura: il vento contro la brace, con la musica del menu
