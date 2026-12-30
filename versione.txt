@@ -1,6 +1,6 @@
-codice=22
-nome=4.0
-file=Vento-e-Brace-4.0.apk
+codice=23
+nome=4.1
+file=Vento-e-Brace-4.1.apk
 peso=57774836
-sha256=335afc069182ced2e5c2bbc2f8bd3191b5c5f1bd7bcffbb7ec368dc63a1d436f
-note=Filmato d'apertura: il vento contro la brace, con la musica del menu
+sha256=63c1dc2837f60ba2251c8ac8277ca50eec24c32ee34caf375cd5454b98f40ba3
+note=Intro con la nuova voce di Lan e passaggio fluido dal film al menu
