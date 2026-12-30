@@ -1,6 +1,6 @@
-codice=20
-nome=3.8
-file=Vento-e-Brace-3.8.apk
-peso=30139124
-sha256=120530a313d80bf1b11b694cf8fcdacef5f30a90a2f6a10308bdaa9fb2aa006f
-note=Colonna sonora nuova, voci vere per Electro e Bao, frasi d'entrata prima dello scontro
+codice=21
+nome=3.9
+file=Vento-e-Brace-3.9.apk
+peso=46957300
+sha256=55b9837ec8b27dc822e7c40a6de4f6bc945ef28e01bda14e4f77eca69273a630
+note=Voci vere per tutti e sette i lottatori e un brano da battaglia diverso per ogni arena
