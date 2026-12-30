@@ -1,6 +1,6 @@
-codice=19
-nome=3.7
-file=Vento-e-Brace-3.7.apk
-peso=36545268
-sha256=ca45296980967c23dcfccfba9b0803a1582d2882bdb489d190c28110b21c12e9
-note=Nuovi Bao, Electro e Gola dei colossi, generazione di fotogrammi
+codice=20
+nome=3.8
+file=Vento-e-Brace-3.8.apk
+peso=30139124
+sha256=120530a313d80bf1b11b694cf8fcdacef5f30a90a2f6a10308bdaa9fb2aa006f
+note=Colonna sonora nuova, voci vere per Electro e Bao, frasi d'entrata prima dello scontro
