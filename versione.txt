@@ -1,6 +1,6 @@
-codice=23
-nome=4.1
-file=Vento-e-Brace-4.1.apk
-peso=57774836
-sha256=63c1dc2837f60ba2251c8ac8277ca50eec24c32ee34caf375cd5454b98f40ba3
-note=Intro con la nuova voce di Lan e passaggio fluido dal film al menu
+codice=24
+nome=4.2
+file=Vento-e-Brace-4.2.apk
+peso=57905908
+sha256=f39ccb10ab7b3a2bf6411a1ee0d3fb615687535b61199507eb743a1f9a699b13
+note=Dialoghi tra Lan e Bao prima dell’incontro
